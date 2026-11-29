@@ -10,7 +10,7 @@
     <a href="https://github.com/AshleyyyTMP/ModelForge-Releases/releases/latest">
       <img src="https://img.shields.io/github/v/release/AshleyyyTMP/ModelForge-Releases?style=for-the-badge&label=LATEST%20VERSION&color=5865F2" alt="Latest Version" />
     </a>
-    <a href="https://github.com/AshleyyyTMP/ModelForge-Releases/releases/latest/download/ModelForge-Setup-0.16.1.exe">
+    <a href="https://github.com/AshleyyyTMP/ModelForge-Releases/releases/latest/download/ModelForge-Setup-0.16.4.exe">
       <img src="https://img.shields.io/badge/DOWNLOAD-LATEST-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest" />
     </a>
     <img src="https://img.shields.io/badge/STATUS-BETA-e67e22?style=for-the-badge" alt="Status: Beta" />
